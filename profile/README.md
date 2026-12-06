@@ -6,14 +6,9 @@
   <h1>The development environment for coding agents</h1>
 
   <p>
-    Satellite is a desktop app for running many coding agents at once.<br>
-    Every piece of work gets its own worktree, its own branch and your own Claude Code,<br>
-    all in one window that shows what each agent is doing and which one needs you.
-  </p>
-
-  <p>
-    Free and open source under MIT, for macOS, Windows and Linux.<br>
-    No account, no server and no telemetry.
+    Run Claude Code, Codex or your own agents side by side, across all your projects.<br>
+    Each task gets its own worktree and branch, in one window that shows<br>
+    what every agent is doing and which one needs you.
   </p>
 
   <p>
